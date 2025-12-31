@@ -1,0 +1,52 @@
+INSIGHTS – SQL SALES PERFORMANCE ANALYSIS
+
+1. Best performing product categories and sub-categories
+Furniture is most sold category by quantity, with 4,441 units sold, followed closely by Electronics (4,258 units) and Office Supplies (4,046 units). Sales volumes across categories look balanced indicating diversified customer demand, suggesting that the business is not overly dependent on a single category for volume-driven sales.
+At the sub-category level, Tables contribute the highest share, accounting for 10.22% of total quantity sold, closely followed by Sofas (9.67%) and Electronic Games (9.57%).
+
+
+2. Top Revenue-Generating States and Cities
+New York is the highest revenue-contributing state, generating ₹1.13M, followed by Florida (₹1.09M) and California (₹1.09M). The concentration of revenue in these states indicates strong market penetration in economically active regions. Continued investment in sales, marketing, and logistics in these states could yield higher returns.
+At the city level, Orlando leads revenue contribution with 7.31% of total revenue, closely followed by San Francisco (7.12%) and Buffalo (6.77%). Revenue is well distributed across multiple cities rather than being dominated by a few, highlighting a geographically diversified revenue base.
+
+
+3. Revenue contribution by different sub-category of products
+Revenue is evenly distributed across multiple sub-categories, with Markers (10.16%) and Tables (10.11%) emerging as the top revenue contributors. High-value items such as Sofas (9.19%) and Printers are not far behind, indicating a balanced revenue mix. This diversification reduces revenue risk.
+
+
+4. Profit contribution by sub-category
+Markers contribute the highest share of profit (10.85%), followed by Tables and Paper, indicating strong margin efficiency in office consumables. In contrast, furniture items like Sofas and Chairs generate relatively lower profit shares, suggesting higher cost or discount pressures.
+
+
+5. Top profit-generating cities and states
+Orlando leads all cities in total profit, followed by Buffalo, Miami, Rochester, and San Francisco, indicating that profitability is not limited to traditional large metros.
+At the state level, Florida (19.17%) and New York (19.15%) together account for nearly 38% of total profit, establishing them as the primary profit centers for the business. 
+
+
+6. Average profit per order by state
+Florida records the highest average profit per order (≈1,543), followed by New York and Texas. This indicates strong per-transaction profitability in these states. California generates high overall revenue but has lower average profit, suggesting thinner margins or higher operational costs, highlighting an opportunity to improve pricing or cost efficiency in that market.
+
+
+7.Payment mode preference
+Debit Card and Credit Card are the most frequently used payment modes, followed by UPI, indicating a strong customer preference for digital and cashless transactions. Continued use of EMI and Cash on Delivery suggests that customers still value payment flexibility.
+
+
+8. Order Distribution by State and Cities
+New York (18.93%) and California (18.26%) record the highest number of orders. This indicates that order volume is concentrated in few states. However, the relatively close percentages across the top states suggest some uniformity in demand across regions rather than extreme dependence on a single market.
+At the city level, Buffalo leads with 7.54% of total orders, followed by San Francisco and Orlando. There is absence of a dominant city, indicating a well-distributed order base across multiple cities.
+
+
+9. Customer order frequency distribution
+A majority of customers (504 customers) place only one order. The number of customers drops sharply for higher order frequencies. This strong decline indicates low repeat purchase behavior, suggesting that while customer acquisition is effective, customer retention remains a key area for improvement.
+
+
+10. Latest order of each customer
+Customers whose last order dates are older represent a high churn risk segment, while recently active customers are strong candidates for retention campaigns, cross-selling, and loyalty programs.
+
+
+11. Top customers by State
+Top revenue-generating customers in each state are identified. They are critical for retention, personalized engagement, and priority account management.
+
+
+12. Customer Concentration, Revenue & Profit Contribution by State
+Across states, customer share, revenue share, and profit share are largely aligned. New York and Florida stand out, generating higher profit percentages (≈19%) than their customer share, suggesting strong per-customer profitability in these states. In contrast, Ohio shows lower revenue and profit contribution relative to its customer base. This can help identify states where customer value maximization is strong versus where improvements are needed.

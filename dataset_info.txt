@@ -1,0 +1,15 @@
+Dataset Name: SalesData
+Source: Kaggle
+
+Columns:
+- Order ID
+- Amount
+- Profit
+- Quantity
+- Category
+- Sub-Category
+- PaymentMode
+- Order Date
+- CustomerName
+- State
+- City
